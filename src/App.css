@@ -1,0 +1,163 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* App Container */
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.4s ease, color 0.4s ease;
+  padding: 20px;
+}
+
+/* Light Theme */
+.app.light {
+  background: #f8fafc;
+  color: #1e293b;
+}
+
+/* Dark Theme */
+.app.dark {
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.header p {
+  font-size: 1rem;
+  opacity: 0.8;
+}
+
+/* Theme Card */
+.theme-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 30px;
+  border-radius: 16px;
+  text-align: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+/* Card Colors */
+.app.light .theme-card {
+  background: white;
+}
+
+.app.dark .theme-card {
+  background: #1e293b;
+}
+
+/* Theme Icon */
+.theme-icon {
+  font-size: 4rem;
+  margin: 20px 0;
+}
+
+/* Theme Name */
+.theme-name {
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+/* Button */
+button {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 14px 24px;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+/* Button - Light */
+.app.light button {
+  background: #2563eb;
+  color: white;
+}
+
+.app.light button:hover {
+  background: #1d4ed8;
+}
+
+/* Button - Dark */
+.app.dark button {
+  background: #38bdf8;
+  color: #0f172a;
+}
+
+.app.dark button:hover {
+  background: #0ea5e9;
+}
+
+/* =====================
+   Tablet
+===================== */
+
+@media (max-width:768px){
+
+  .header h1{
+      font-size:rem;
+  }
+
+  .theme-card{
+      padding:25px;
+  }
+
+  .theme-icon{
+      font-size:3.5rem;
+  }
+
+}
+
+/* =====================
+   Mobile
+===================== */
+
+@media (max-width:480px){
+
+  .header h1{
+      font-size:1.7rem;
+  }
+
+  .header p{
+      font-size:.9rem;
+  }
+
+  .theme-card{
+      padding:20px;
+  }
+
+  .theme-icon{
+      font-size:3rem;
+  }
+
+  .theme-name{
+      font-size:1.1rem;
+  }
+
+  button{
+      width:100%;
+      padding:12px;
+  }
+
+}
